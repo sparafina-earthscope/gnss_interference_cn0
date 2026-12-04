@@ -51,7 +51,7 @@ All the settings are in the notebook's **Configuration** cell:
 - **`OBS_CODES`**: the signals to screen. The default is GPS L1 C/A (`1C`) and L2 P(Y) (`2W`).
 - **`FALSE_ALERT_RATE`**: the fraction of clean epochs allowed to alarm. The detector thresholds are derived from it for each station and band.
 
-The example configuration screens P034 (Albuquerque, New Mexico) against JFWS (Wisconsin) for 20–23 January 2019. It illustrates the workflow and does not assume interference occurred. To validate the method, use periods of announced interference, such as the US Federal Aviation Administration's notices (NOTAMs) for GPS interference testing.
+The example configuration screens P034 (Albuquerque, New Mexico) against JFWS (Wisconsin) for 20–23 November 2026, using a baseline from 2–16 October 2026. It illustrates the workflow and does not assume interference occurred. To validate the method, use periods of announced interference, such as the US Federal Aviation Administration's notices (NOTAMs) for GPS interference testing. The satellite-position (ephemeris) service currently covers only 1 October 2026 onward, so choose windows within that range.
 
 ## Limitations
 
