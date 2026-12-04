@@ -1,5 +1,7 @@
 # Screening GNSS receiver data for suspected interference (C/N₀)
 
+![Fitted C/N₀ elevation model with GNSS satellite tracks](fitted_elevation_model_gnss_tracks.png)
+
 A worked example of screening archived GNSS observations for radio-frequency interference (RFI): unwanted signals in the GNSS bands that degrade reception. It uses the carrier-to-noise density ratio (C/N₀) that a receiver records for each satellite it tracks. The notebook uses the [EarthScope SDK](https://gitlab.com/earthscope/public/earthscope-sdk) to retrieve observations and satellite positions from the NSF NGF GNSS archive, but the method applies to any fixed receiver that logs C/N₀ for each satellite.
 
 The output is a list of **suspected interference events**, each labeled conservatively. Receiver observations can show that signal quality dropped on many satellites at once. On their own, they cannot identify the transmitter or its cause, or reliably tell RF interference apart from other disturbances.
