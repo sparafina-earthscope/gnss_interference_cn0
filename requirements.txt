@@ -27,7 +27,6 @@ jmespath==1.1.0
 kiwisolver==1.5.0
 matplotlib==3.10.8
 multidict==6.7.1
-nest-asyncio==1.6.0
 numpy==2.4.4
 orjson==3.11.8
 packaging==26.1
